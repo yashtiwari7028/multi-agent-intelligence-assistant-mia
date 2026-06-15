@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/uploads/
+.vscode/
+.venv/
+venv/
+logs/
+.claude/
+node_modules/
